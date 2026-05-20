@@ -20,9 +20,7 @@ The system is designed to practice:
 - Handles multiple clients concurrently
 - Receives files from clients
 - Compresses files using `GZipStream`
-- Sends back:
-  - Compressed file size
-  - Compressed file data
+- Sends the compressed file back to the client
 
 ### 💻 Client (Windows Forms Application)
 - User-friendly GUI interface
